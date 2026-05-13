@@ -1,0 +1,67 @@
+{
+    "laws_sections": [
+        "https://forum.majestic-rp.ru/forums/zakonodatel-naya-baza.1213/"
+    ],
+    "rules_sections": [
+        "https://forum.majestic-rp.ru/forums/general-server-rules/",
+        "https://forum.majestic-rp.ru/forums/rules-of-state-organizations/",
+        "https://forum.majestic-rp.ru/forums/rules-of-criminal-organizations/"
+    ],
+    "custom_threads": [
+        {
+            "title": "Устав SANG",
+            "url": "https://forum.majestic-rp.ru/threads/ustav-sang.2249934/",
+            "category": "custom"
+        },
+        {
+            "title": "Регламент: правила поведения в зале Суда",
+            "url": "https://forum.majestic-rp.ru/threads/judicial-branch-reglament-pravila-povedeniya-v-zale-suda.3113148/",
+            "category": "custom"
+        },
+        {
+            "title": "Инструкция по подаче документов в Суд",
+            "url": "https://forum.majestic-rp.ru/threads/judicial-branch-instruktsiya-po-podache-dokumentov-v-sud.3113136/",
+            "category": "custom"
+        },
+        {
+            "title": "Оплата судебной пошлины",
+            "url": "https://forum.majestic-rp.ru/threads/judicial-branch-oplata-sudebnoi-poshliny.3042492/",
+            "category": "custom"
+        },
+        {
+            "title": "Правила подачи обращений в Верховный суд",
+            "url": "https://forum.majestic-rp.ru/threads/supreme-court-pravila-podachi-obrashchenii-v-verkhovnyi-sud.2991952/",
+            "category": "custom"
+        },
+        {
+            "title": "Шаблон обращений в Прокуратуру",
+            "url": "https://forum.majestic-rp.ru/threads/shablon-obrashchenii-v-prokuraturu.3211787/",
+            "category": "custom"
+        },
+        {
+            "title": "Регламент подачи обращений в прокуратуру",
+            "url": "https://forum.majestic-rp.ru/threads/reglament-podachi-obrashchenii-v-prokuraturu.3211784/",
+            "category": "custom"
+        },
+        {
+            "title": "Устав Los Santos Police Department",
+            "url": "https://forum.majestic-rp.ru/threads/ustav-los-santos-police-department.2950516/",
+            "category": "custom"
+        },
+        {
+            "title": "Устав Emergency Medical Service",
+            "url": "https://forum.majestic-rp.ru/threads/ems-ustav-emergency-medical-service-phoenix.3057982/",
+            "category": "custom"
+        },
+        {
+            "title": "Устав департамента шерифа округа Лос-Сантос",
+            "url": "https://forum.majestic-rp.ru/threads/lscsd-ustav.3184923/",
+            "category": "custom"
+        },
+        {
+            "title": "Внутренний Устав FIB",
+            "url": "https://forum.majestic-rp.ru/threads/vnutrennii-ustav-fib.3143755/",
+            "category": "custom"
+        }
+    ]
+}
